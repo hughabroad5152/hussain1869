@@ -1,0 +1,6 @@
+{
+  "name": "KinoFrame",
+  "description": "A modern video streaming platform for discovering, watching, publishing, and discussing films and creator videos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
